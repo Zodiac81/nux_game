@@ -17,8 +17,10 @@ To run this app follow this simple steps:
    DB_ROOT_PASSWORD=nuxgame_root 
    MYSQL_PORT=3311
 
-2. Run in console - make build
-3. Then make up
-4. Run unit tests - make unit
-5. Visit the app in browser http://127.0.0.1:8050
-6. Make sure ports 8050 and 3311 are free on your system
+2. Run in console: make build
+3. Then: make up
+4. Enter php container: make php-fpm
+5. Run migration: php artisan migrate
+6. Run unit tests - make unit
+7. Visit the app in browser http://127.0.0.1:8050
+8. Make sure ports 8050 and 3311 are free on your system
